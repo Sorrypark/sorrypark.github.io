@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9eb">
+  <meta name="description" content="플라라리 공식 게임 지원 페이지입니다. 공지사항, 개발자 블로그, 게임 문의, 이용약관, 개인정보 처리방침과 계정 삭제 안내를 확인하세요.">
+  <title>플라라리 · 게임 지원 | SorryP</title>
+  <link rel="canonical" href="https://sorrypark.github.io/">
+  <link rel="icon" href="naru.png" type="image/png">
+  <meta property="og:title" content="플라라리 · 게임 지원">
+  <meta property="og:description" content="아우로라에서 실바마르까지, 플라라리 모험가를 위한 게임 소식과 이용 안내">
+  <meta property="og:image" content="https://sorrypark.github.io/aurora.png">
+  <meta property="og:url" content="https://sorrypark.github.io/">
+  <meta property="og:type" content="website">
+  <style>
+    * { box-sizing: border-box }
+    :root { color-scheme: light; --ink: #422d21; --green: #254d3c }
+    body {
+      margin: 0; min-height: 100vh; color: var(--ink); word-break: keep-all;
+      background: radial-gradient(ellipse at 52% 5%, #fffef7, transparent 68%),
+                  linear-gradient(160deg,#fff2d9,#fff8e8 54%,#f4ecd1);
+      font: 16px/1.6 system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      letter-spacing: -.035em;
+    }
+    .wrap { width: min(1024px,92%); margin: auto; padding: 24px 0 }
+    a { color: inherit; text-decoration: none; text-underline-offset: 5px }
+    a:hover { text-decoration: underline }
+    a:focus-visible { outline: 3px solid #ba5a15; outline-offset: 4px; border-radius: 4px }
+    svg { height: 1.15em; width: 1.15em; flex-shrink: 0; fill: none; stroke: currentColor;
+          stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+    header, nav, .brand, nav a, .contact, .mail, footer { display: flex; align-items: center }
+    header, .contact, footer { justify-content: space-between; gap: 16px }
+    header { margin: 0 4px 20px }
+    .brand { gap: 12px }
+    .brand img { width: 48px; height: 48px; border-radius: 14px; box-shadow: 0 2px 5px #6c390e25 }
+    h1, h2, p { margin: 0 }
+    h1 { font-size: 20px; font-weight: 850; line-height: 1.3; letter-spacing: -.06em }
+    .studio { font-size: 12px; line-height: 1.5; color: #785c3a; font-weight: 700; letter-spacing: .035em }
+    nav { gap: 26px; font-weight: 650; font-size: 15px }
+    nav a { min-height: 44px; gap: 5px; justify-content: center }
+    nav svg { width: 14px; height: 14px }
+    .store { color: var(--green); border: 1px solid #b5c2a4; background: #f3f6e5;
+             padding: 0 16px; border-radius: 30px; letter-spacing: -.01em }
+    .store:hover { background: #e7eed6; text-decoration: none }
+    main { border-radius: 28px; overflow: hidden; background: #fffdf6; border: 1px solid #dfc398;
+           box-shadow: 0 18px 42px -20px #8257244a, 0 3px 0 #ae7b3725 }
+    .landscape { width: 100%; height: auto; display: block }
+    .contact { padding: clamp(22px,3.4vw,38px) clamp(22px,4vw,46px); border-top: 2px solid #d6a660 }
+    h2 { font-size: clamp(23px,2.25vw,29px); letter-spacing: -.055em; font-weight: 800 }
+    .contact p { margin-top: 5px; color: #695440; font-size: 15px }
+    .mail {
+      justify-content: center; gap: 10px; min-height: 54px; color: #fffcec;
+      font-weight: 600; font-size: 16px; letter-spacing: .005em; border-radius: 32px;
+      background: linear-gradient(#36664b,#204a37); border: 1px solid #1d4934;
+      box-shadow: inset 0 0 0 2px #d0b06b, 0 3px 5px #48351920; padding: 10px 24px;
+    }
+    .mail svg { color: #ffe6a8; height: 21px; width: 21px }
+    .mail:hover { background: #183f30; text-decoration: none }
+    .mail:active, .store:active { transform: translateY(1px) }
+    footer { margin: 20px 6px 0; color: #67533c; font-size: 14px }
+    footer nav { font-size: inherit; font-weight: 500; gap: 22px }
+    footer strong { color: #443323 }
+    small { font-size: 13px; letter-spacing: .01em }
+    @media (max-width: 800px) {
+      .contact { flex-direction: column; text-align: center; gap: 19px }
+      .contact p { text-wrap: balance }
+      header nav, footer nav { gap: 16px }
+      .wrap { padding-top: 16px }
+    }
+    @media (max-width: 625px) {
+      .wrap { width: min(94%, 480px) }
+      header { flex-direction: column; gap: 9px; margin-bottom: 13px }
+      header nav { justify-content: center; gap: clamp(13px,5vw,24px); font-size: 14px }
+      .store { padding: 0 12px; min-height: 40px }
+      .brand img { width: 42px; height: 42px; border-radius: 12px }
+      h1 { font-size: 18px }
+      main { border-radius: 19px }
+      .contact { padding: 24px 14px 28px }
+      .contact p { max-width: 24em; font-size: 14px }
+      .mail { padding: 10px 16px; font-size: 15px; max-width: 100%; overflow-wrap: anywhere }
+      footer { flex-direction: column; gap: 5px; margin: 12px 0 0 }
+      footer nav { font-size: 13px; gap: 14px }
+      small { order: 2 }
+    }
+    nav, header, footer { flex-wrap: wrap }
+    @media (max-width: 360px) {
+      nav { justify-content: center; font-size: 13px }
+      header nav, footer nav { column-gap: 10px; row-gap: 0 }
+      .mail { gap: 6px; font-size: 14px }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="naru.png" width="512" height="512" alt="">
+        <div><h1>플라라리</h1><p class="studio">SorryP</p></div>
+      </div>
+      <nav aria-label="공식 채널">
+        <a href="https://cafe.naver.com/f-e/cafes/31835527/menus/2?viewType=L">공식 카페<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M4 14 14 4M5 4h9v9"/></svg></a>
+        <a href="https://devserver.tistory.com/">개발자 블로그<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M4 14 14 4M5 4h9v9"/></svg></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.sorryp.plarari">Google Play<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M4 14 14 4M5 4h9v9"/></svg></a>
+      </nav>
+    </header>
+    <main>
+      <img class="landscape" src="aurora.png" width="1024" height="500" fetchpriority="high" alt="플라라리 로고와 아우로라의 꽃길에서 등불을 든 나르">
+      <section class="contact" aria-labelledby="help">
+        <div>
+          <h2 id="help">게임 이용 문의</h2>
+          <p>캐릭터 이름과 문제가 발생한 상황을 이메일로 알려 주세요.</p>
+        </div>
+        <a class="mail" href="mailto:sorrypark1127@gmail.com?subject=%5B%ED%94%8C%EB%9D%BC%EB%9D%BC%EB%A6%AC%5D%20%EA%B2%8C%EC%9E%84%20%EB%AC%B8%EC%9D%98">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></svg>
+          sorrypark1127@gmail.com
+        </a>
+      </section>
+    </main>
+    <footer>
+      <small>© SorryP</small>
+      <nav aria-label="이용 안내">
+        <a href="https://devserver.tistory.com/62">이용약관</a>
+        <a href="https://devserver.tistory.com/63"><strong>개인정보 처리방침</strong></a>
+        <a href="https://devserver.tistory.com/64">계정 삭제 안내</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
